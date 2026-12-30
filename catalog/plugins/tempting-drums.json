@@ -1,0 +1,12 @@
+{
+  "id": "tempting-drums",
+  "name": "Tempting Drums",
+  "author": "Granular Drift",
+  "repo": "createdculture/TemptingDrums",
+  "kind": "instrument",
+  "license": "GPL-3.0-or-later",
+  "summary": "Six-voice Tempest-style drum and synth voice, a fork of Sturm-TP with a new filter and corrected waves. One instance plays 16-pad kits you can load, randomize and save, with glitch, echo, granular and reverb effects and a send per sound. Loads your own SysEx dumps and Prophet VS ROM images; none included.",
+  "style": "drum-machine",
+  "tags": ["analog-modeling", "drums", "kits", "distortion", "granular", "reverb", "sysex-import", "tempest"],
+  "screenshot": "https://raw.githubusercontent.com/createdculture/TemptingDrums/v0.4.0/docs/img/filter.png"
+}
