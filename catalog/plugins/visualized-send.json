@@ -1,0 +1,14 @@
+{
+  "id": "visualized-send",
+  "name": "VisualizED Send",
+  "author": "Granular Drift",
+  "repo": "createdculture/VisualizED",
+  "kind": "effect",
+  "license": "MIT",
+  "depends": ["visualized>=1.1.1"],
+  "summary": "Companion to VisualizED: an insert effect that lets it draw the sound of the master or of a single track, up to eight at once. The sound passes through unchanged. Needs VisualizED 1.1.1 or later in the same project.",
+  "style": "utility",
+  "tags": ["visualizer", "routing", "audio-analysis"],
+  "asset_pattern": "VisualizED-Send-*-mpc-armv7.zip",
+  "screenshot": "https://raw.githubusercontent.com/createdculture/VisualizED/visualized-send-v1.1.1/docs/img/send.png"
+}
