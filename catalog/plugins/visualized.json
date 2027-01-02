@@ -1,0 +1,13 @@
+{
+  "id": "visualized",
+  "name": "VisualizED",
+  "author": "Granular Drift",
+  "repo": "createdculture/VisualizED",
+  "kind": "instrument",
+  "license": "MIT AND BSD-2-Clause AND BSD-3-Clause AND LGPL-2.1-or-later",
+  "summary": "Video synthesizer in time with the music: 24 worlds, 105 Python patches, your pictures and videos, step sequencer. Makes no sound. The full picture shows in a browser on your network: it runs a web server there without a password (can be turned off). Hears tracks through VisualizED Send. Contains flashing images.",
+  "style": "experimental",
+  "tags": ["visualizer", "generative", "step-sequencer", "tempo-sync", "network", "web", "performance"],
+  "asset_pattern": "VisualizED-[0-9]*-mpc-armv7.zip",
+  "screenshot": "https://raw.githubusercontent.com/createdculture/VisualizED/visualized-v1.1.1/docs/img/play.png"
+}
